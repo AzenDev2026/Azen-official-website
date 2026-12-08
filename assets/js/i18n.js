@@ -8,10 +8,11 @@
 
     NV.translations = {
         en: {
-            update_counter: 'update 31',
+            update_counter: 'update 32',
             nav_home: 'Home',
             scroll_hint: 'Scroll down',
             nav_news: 'News',
+            nav_ecosystem: 'Ecosystem',
             nav_features: 'Features',
             nav_download: 'Download',
             nav_reviews: 'Reviews',
@@ -147,10 +148,11 @@
             comments: '"NVazen gives me a clean, pure Linux experience. The ALRM 4 in NVazen Linux is amazing."\n— Community feedback\n\n"The ISO is finally here — downloaded from Internet Archive and installed successfully!"\n— Tester\n\n"The customization based on Arch is clever. Runs smoothly on my old machine. Looking forward to the ecosystem!"'
         },
         zh: {
-            update_counter: '第 31 次更新',
+            update_counter: '第 32 次更新',
             nav_home: '首页',
             scroll_hint: '向下滚动',
             nav_news: '新闻',
+            nav_ecosystem: '生态',
             nav_features: '优势',
             nav_download: '下载',
             nav_reviews: '评价',
@@ -285,10 +287,11 @@
             comments: '"NVazen 给了我一种干净、纯粹的 Linux 体验。NVazen Linux 搭载的 ALRM 4 更是让人惊喜。"\n— 来自社区的反馈\n\n"ISO 镜像终于来了，已经在 Internet Archive 下载并安装成功！"\n— 测试用户\n\n"基于 Arch 的定制很巧妙，在我的旧电脑上也能流畅运行。期待后续的软件生态完善！"'
         },
         ja: {
-            update_counter: '更新 31',
+            update_counter: '更新 32',
             nav_home: 'ホーム',
             scroll_hint: 'スクロール',
             nav_news: 'ニュース',
+            nav_ecosystem: 'エコシステム',
             nav_features: '特徴',
             nav_download: 'ダウンロード',
             nav_reviews: 'レビュー',
@@ -424,10 +427,11 @@
             comments: '"NVazen はクリーンで純粋な Linux 体験を提供します。NVazen Linux の ALRM 4 は素晴らしいです。"\n— コミュニティフィードバック\n\n"ISO がついに登場 — Internet Archive からダウンロードして無事インストールしました！"\n— テスター\n\n"Arch ベースのカスタマイズは巧妙で、古いマシンでもスムーズに動作します。"'
         },
         ko: {
-            update_counter: '업데이트 31',
+            update_counter: '업데이트 32',
             nav_home: '홈',
             scroll_hint: '스크롤',
             nav_news: '뉴스',
+            nav_ecosystem: '에코시스템',
             nav_features: '기능',
             nav_download: '다운로드',
             nav_reviews: '리뷰',

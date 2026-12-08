@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVazen Ecosystem — Apps, Widgets and Engine — NVazen™ Linux</title>
+    <meta name="description" content="The NVazen ecosystem: NAAP, NVazenMenu, DeepTerminal, Azenium, NVazenSettings, ArchiveManager, ProcManager, Azen Search and more — one design language on KDE Plasma.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://azen.dev/ecosystem.html">
+    <meta name="keywords" content="NVazen, NVazen ecosystem, NAAP, NVazenMenu, DeepTerminal, Azenium, NVazenSettings, ArchiveManager, ProcManager, Azen Search, KDE Plasma, open source">
+    <meta property="og:title" content="NVazen Ecosystem — Apps, Widgets and Engine">
+    <meta property="og:description" content="NAAP, NVazenMenu, DeepTerminal, Azenium and the rest of the NVazen ecosystem — one design language on KDE Plasma.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://azen.dev/ecosystem.html">
+    <meta property="og:image" content="https://azen.dev/scr1.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NVazen Ecosystem — Apps, Widgets and Engine">
+    <meta name="twitter:description" content="NAAP, NVazenMenu, DeepTerminal, Azenium and the rest of the NVazen ecosystem — one design language on KDE Plasma.">
+    <meta name="twitter:image" content="https://azen.dev/scr1.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icon.png">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/ecosystem.css">
+</head>
+<body data-bg-effect="full">
+<div class="app" id="app">
+
+    <!-- ================= 左侧导航栏 ================= -->
+    <aside class="sidebar" id="sidebar">
+        <div class="side-brand">
+            <a class="brand" href="index.html" aria-label="NVazen Linux home">
+                <img src="icon.png" alt="NVazen Linux">
+                <span class="brand-text">NVazen<span class="tm">™</span> Linux</span>
+            </a>
+        </div>
+        <div class="side-update" data-i18n="update_counter">update 32</div>
+
+        <nav class="side-nav" aria-label="Primary">
+            <a class="side-link" href="index.html" data-nav="index.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5"/><path d="M6 9.5V20h12V9.5"/></svg>
+                <span class="side-label" data-i18n="nav_home">Home</span>
+            </a>
+            <a class="side-link" href="news.html" data-nav="news.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
+                <span class="side-label" data-i18n="nav_news">News</span>
+            </a>
+            <a class="side-link" href="ecosystem.html" data-nav="ecosystem.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+                <span class="side-label" data-i18n="nav_ecosystem">Ecosystem</span>
+            </a>
+            <a class="side-link" href="index.html#features">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.4 5 5.6.7-4.1 3.8 1.1 5.5L12 16.6 6.9 19l1.1-5.5L4 9.7l5.6-.7z"/></svg>
+                <span class="side-label" data-i18n="nav_features">Features</span>
+            </a>
+            <a class="side-link" href="index.html#download">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m8 11 4 4 4-4"/><path d="M4 19h16"/></svg>
+                <span class="side-label" data-i18n="nav_download">Download</span>
+            </a>
+            <a class="side-link" href="index.html#reviews">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v11H9l-5 4z"/></svg>
+                <span class="side-label" data-i18n="nav_reviews">Reviews</span>
+            </a>
+            <a class="side-link" href="index.html#requirements">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12"/><path d="M8 12h12"/><path d="M8 18h12"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/></svg>
+                <span class="side-label" data-i18n="nav_requirements">Requirements</span>
+            </a>
+            <a class="side-link" href="distro.html" data-nav="distro.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>
+                <span class="side-label" data-i18n="nav_distros">Distros</span>
+            </a>
+            <a class="side-link" href="search.html" data-nav="search.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></svg>
+                <span class="side-label" data-i18n="nav_search">Search</span>
+            </a>
+            <a class="side-link" href="support.html" data-nav="support.html">
+                <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/></svg>
+                <span class="side-label" data-i18n="nav_repos">GitHub</span>
+            </a>
+        </nav>
+
+        <div class="side-bottom">
+            <button class="side-toggle" id="sidebarToggle" title="Collapse sidebar" aria-label="Toggle sidebar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/><path d="m20 6-6 6 6 6"/></svg>
+            </button>
+            <div class="settings-wrapper">
+                <button class="icon-btn" id="settingsBtn" title="Settings" aria-label="Settings">
+                    <svg class="side-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><path d="M4 17h4"/><path d="M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+                </button>
+                <div class="settings-menu" id="settingsMenu">
+                    <div class="settings-group">
+                        <span class="settings-group-label" data-i18n="settings_language">Language</span>
+                        <div class="settings-group-options">
+                            <button class="opt-btn active" data-lang-opt="en">English</button>
+                            <button class="opt-btn" data-lang-opt="zh">简体中文</button>
+                            <button class="opt-btn" data-lang-opt="ja">日本語</button>
+                            <button class="opt-btn" data-lang-opt="ko">한국어</button>
+                        </div>
+                    </div>
+                    <div class="settings-group">
+                        <span class="settings-group-label" data-i18n="settings_theme">Theme</span>
+                        <div class="settings-group-options">
+                            <button class="opt-btn active" data-theme-opt="dark"><span data-i18n="theme_dark">Dark</span></button>
+                            <button class="opt-btn" data-theme-opt="light"><span data-i18n="theme_light">Light</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="main">
+
+<div class="subpage-header eco-hero">
+    <div class="container">
+        <p class="eco-kicker" data-i18n="eco_kicker">NVazen Ecosystem</p>
+        <h1 data-i18n="eco_title">One ecosystem, built like one product.</h1>
+        <p class="eco-lead" data-i18n="eco_lead">NVazen is more than an ISO. These are the applications, widgets and engine that share one design language — native, local-first, and made to work together on KDE Plasma.</p>
+        <div class="eco-pills">
+            <span class="eco-pill">KDE Plasma 6</span>
+            <span class="eco-pill" data-i18n="eco_pill_open">Open source</span>
+            <span class="eco-pill" data-i18n="eco_pill_local">Local-first</span>
+        </div>
+    </div>
+</div>
+
+<div class="subpage-content eco-content">
+    <div class="container">
+
+        <section class="eco-section" id="core">
+            <div class="eco-section-head reveal">
+                <div>
+                    <h2 data-i18n="eco_group_core">Core platform</h2>
+                    <p data-i18n="eco_group_core_desc">The engine and the shell that make NVazen feel like NVazen.</p>
+                </div>
+                <span class="eco-count">04</span>
+            </div>
+            <div class="eco-grid">
+                <article class="eco-card reveal" data-accent="blue">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>NAAP</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_naap_tag">Linux App Nap</p>
+                        <p class="eco-desc" data-i18n="eco_naap_desc">Freezes hidden windows with cgroup v2 and thaws them instantly when they regain focus. A breathing cycle keeps D-Bus and IPC responsive while the battery lasts longer.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">KWin</span><span class="eco-chip">cgroup v2</span><span class="eco-chip">C++</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/NAAP" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="violet">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>NVazenMenu</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_menu_tag">Windows 11 style start menu</p>
+                        <p class="eco-desc" data-i18n="eco_menu_desc">Search, categories, pinned apps and power actions for Plasma 6 — plus a side panel for KDE Connect, live system information, or both merged into one column.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Plasma 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/NVazenMenu" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="teal">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9c.14.61.62 1.09 1.23 1.23H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51.77z"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>NVazenSettings</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_settings_tag">Settings center</p>
+                        <p class="eco-desc" data-i18n="eco_settings_desc">A Windows 11 style home for appearance, system, network and updates, driving real KDE, systemd and pacman commands underneath.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">QML</span><span class="eco-chip">C++</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/NVazenSettings" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="amber">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/><path d="M12 8v6"/><path d="m9 12 3 3 3-3"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>NVazen Update</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_update_tag">Graphical updater</p>
+                        <p class="eco-desc" data-i18n="eco_update_desc">Project news, release notes and one-click component updates in a single window, with offline caching when GitHub is unreachable.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Qt 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/nvazen-update" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="eco-section" id="apps">
+            <div class="eco-section-head reveal">
+                <div>
+                    <h2 data-i18n="eco_group_apps">Desktop applications</h2>
+                    <p data-i18n="eco_group_apps_desc">Daily drivers with a Windows 11 silhouette and a native Linux core.</p>
+                </div>
+                <span class="eco-count">04</span>
+            </div>
+            <div class="eco-grid">
+                <article class="eco-card reveal" data-accent="blue">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>DeepTerminal</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_dt_tag">Native terminal</p>
+                        <p class="eco-desc" data-i18n="eco_dt_desc">A real PTY terminal with tabs, split view, session restore, scrollback search, IME input and styled prompts — PowerShell 7, Bash or any shell.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Qt</span><span class="eco-chip">Python</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/DeepTerminal" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="violet">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>Azenium</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_azenium_tag">Chromium browser</p>
+                        <p class="eco-desc" data-i18n="eco_azenium_desc">A lightweight multi-tab browser on the Chromium engine, with address-bar suggestions, local history and a compact window that feels native.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">PyQt6</span><span class="eco-chip">QtWebEngine</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/azenium" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="amber">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>ArchiveManager</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_archive_tag">Explorer style file manager</p>
+                        <p class="eco-desc" data-i18n="eco_archive_desc">Built on the real Dolphin engine: tabs, breadcrumb navigation, search, archive tools, and dark or light themes.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Dolphin</span><span class="eco-chip">PyQt6</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/ArchiveManager" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="green">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 10h2l1.5-3 2 6 1.5-3h3"/><path d="M9 21h6"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>ProcManager</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_proc_tag">Task manager</p>
+                        <p class="eco-desc" data-i18n="eco_proc_desc">Processes, CPU, memory, disks, network and GPUs in a Windows 11 Task Manager layout — including what the system honestly cannot read.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">PyQt6</span><span class="eco-chip">Web UI</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/ProcManager" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="eco-section" id="widgets">
+            <div class="eco-section-head reveal">
+                <div>
+                    <h2 data-i18n="eco_group_widgets">Panel widgets</h2>
+                    <p data-i18n="eco_group_widgets_desc">Small pieces that make the taskbar feel finished.</p>
+                </div>
+                <span class="eco-count">04</span>
+            </div>
+            <div class="eco-grid">
+                <article class="eco-card reveal" data-accent="violet">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>Azen Search</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_search_tag">Panel search</p>
+                        <p class="eco-desc" data-i18n="eco_search_desc">A Windows 11 style search capsule with fuzzy ranking, grouped results and a popup that opens centred on the screen.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Plasma 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/azen-search" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="slate">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="5"/><circle cx="9" cy="12" r="1.3"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>Azen Notch</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_notch_tag">Dynamic Island for Plasma</p>
+                        <p class="eco-desc" data-i18n="eco_notch_desc">A black pill on the top panel that springs open for notifications, volume and media, then folds away again.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Plasma 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/azen-notch" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="amber">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>Azen Clock</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_clock_tag">Panel clock</p>
+                        <p class="eco-desc" data-i18n="eco_clock_desc">Time and date can hug the left, centre or right edge of the panel — Windows 10 style. Click for a month calendar.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Plasma 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/azen-panel-widgets" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="teal">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>Azen Notification Center</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_notify_tag">Notification popup</p>
+                        <p class="eco-desc" data-i18n="eco_notify_desc">Windows 11 style notification history, with quick cards for an NVazen update check and the latest KDE news.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Plasma 6</span><span class="eco-chip">QML</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/azen-panel-widgets" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="eco-section" id="tools">
+            <div class="eco-section-head reveal">
+                <div>
+                    <h2 data-i18n="eco_group_tools">Tools &amp; toys</h2>
+                    <p data-i18n="eco_group_tools_desc">Utilities worth keeping in the path, and one small friend.</p>
+                </div>
+                <span class="eco-count">02</span>
+            </div>
+            <div class="eco-grid">
+                <article class="eco-card reveal" data-accent="green">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>sysfetch</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_sysfetch_tag">System info in the terminal</p>
+                        <p class="eco-desc" data-i18n="eco_sysfetch_desc">A fastfetch-style summary with a custom logo, colour blocks and a complete hardware and software readout.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">Python</span><span class="eco-chip">CLI</span>
+                            <a class="eco-link" href="https://github.com/AzenDev2026/sysfetch" target="_blank" rel="noopener"><span data-i18n="eco_source">Source</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="eco-card reveal" data-accent="pink">
+                    <div class="eco-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9z"/></svg>
+                    </div>
+                    <div class="eco-body">
+                        <div class="eco-head"><h3>DeepPet</h3></div>
+                        <p class="eco-tagline" data-i18n="eco_pet_tag">Pixel whale desktop pet</p>
+                        <p class="eco-desc" data-i18n="eco_pet_desc">A tiny blue whale that blinks, breathes, sleeps and jumps when poked. It is the desktop avatar of the whale mom — pure pixel comfort.</p>
+                        <div class="eco-foot">
+                            <span class="eco-chip">PyQt6</span><span class="eco-chip">PixelArt</span>
+                            <span class="eco-link eco-link--muted" data-i18n="eco_local">Local build</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <p class="eco-note reveal" data-i18n="eco_note">Mature components only. Everything listed here is developed in the open and used on the NVazen desktop.</p>
+
+        <div class="eco-cta reveal">
+            <div>
+                <h2 data-i18n="eco_cta_title">Follow the build</h2>
+                <p data-i18n="eco_cta_desc">New components and releases land on GitHub first.</p>
+            </div>
+            <a class="btn btn-accent" href="https://github.com/AzenDev2026" target="_blank" rel="noopener" data-i18n="eco_cta_btn">Browse all repositories</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container footer-grid">
+        <div>
+            <p><strong>© 2026 梁子珽</strong> <span data-i18n="footer_original">· 原创作品</span></p>
+            <p>NVazen<span class="tm">™</span> Linux — <span data-i18n="footer_brand">基于 Arch Linux 的定制发行版</span></p>
+            <p data-i18n="footer_gpl">遵守 GPLv3 开源协议</p>
+        </div>
+        <div class="footer-note">
+            <p data-i18n="footer_note">本系统基于 Arch Linux，所有修改及衍生代码遵循 GPLv3。</p>
+            <p style="margin-top:8px;" data-i18n="footer_repo">GitHub 仓库 · 开源共建</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/ecosystem-i18n.js"></script>
+<script src="assets/js/site.js"></script>
+    </div><!-- /.main -->
+</div><!-- /.app -->
+</body>
+</html>

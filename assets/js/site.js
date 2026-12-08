@@ -155,7 +155,7 @@
     /* ---------- active nav link ---------- */
     function markActiveNav() {
         var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
-        document.querySelectorAll('.nav-link[data-nav]').forEach(function (link) {
+        document.querySelectorAll('.side-link[data-nav], .nav-link[data-nav]').forEach(function (link) {
             var target = (link.getAttribute('data-nav') || '').toLowerCase();
             link.classList.toggle('active', target === page);
         });
