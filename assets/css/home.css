@@ -906,3 +906,16 @@
     .arch-logo { width: 48px; height: 48px; }
     .laptop-base { height: 64px; }
 }
+
+/* 首页下载区块：指向完整 Download Center 的提示 */
+.dl-center-hint {
+    margin-top: 18px;
+    font-size: 13.5px;
+    color: var(--text-3);
+}
+.dl-center-hint a {
+    color: var(--accent-text);
+    font-weight: 600;
+    margin-left: 4px;
+    white-space: nowrap;
+}

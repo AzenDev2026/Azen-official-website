@@ -46,6 +46,13 @@
             if (text !== '') el[i].textContent = text;
         }
         document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : lang);
+        /* 手机顶栏只显示图标：给每个导航项补 title / aria-label，便于识别与读屏 */
+        document.querySelectorAll('.side-link .side-label').forEach(function (label) {
+            var link = label.closest('.side-link');
+            if (!link) return;
+            var name = (label.textContent || '').trim();
+            if (name) { link.setAttribute('title', name); link.setAttribute('aria-label', name); }
+        });
         document.querySelectorAll('[data-lang-opt]').forEach(function (btn) {
             btn.classList.toggle('active', btn.getAttribute('data-lang-opt') === lang);
         });
