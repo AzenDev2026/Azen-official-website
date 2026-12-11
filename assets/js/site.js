@@ -161,9 +161,12 @@
 
     /* ---------- active nav link ---------- */
     function markActiveNav() {
-        var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        /* Cloudflare Pages 用 pretty URL（/downloads 而不是 /downloads.html），
+           两边都去掉 .html 再比较，否则线上子页面的侧栏高亮永远不亮。 */
+        var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase()
+            .replace(/\.html$/, '') || 'index';
         document.querySelectorAll('.side-link[data-nav], .nav-link[data-nav]').forEach(function (link) {
-            var target = (link.getAttribute('data-nav') || '').toLowerCase();
+            var target = (link.getAttribute('data-nav') || '').toLowerCase().replace(/\.html$/, '');
             link.classList.toggle('active', target === page);
         });
     }
