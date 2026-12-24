@@ -5,7 +5,7 @@
     'use strict';
 
     window.NV_NEWS = {
-        order: ['2026-12-24', '2026-11-27', '2026-11-26', '2026-11-21', '2026-10-06', '2026-10-01'],
+        order: ['2026-12-24', '2026-12-22', '2026-11-27', '2026-11-26', '2026-11-21', '2026-10-06', '2026-10-01'],
         articles: {
             '2026-12-24': {
                 tag: { en: 'Release', zh: '发布', ja: 'リリース', ko: '릴리스' },
@@ -49,6 +49,47 @@
                         '작업 메뉴는 NVDE 설정 또는 Ctrl+= / Ctrl+- / Ctrl+0으로 크기를 바꿀 수 있으며 고정 앱, 앱 폴더, 전체 앱 그리드가 새 크기에 맞춰 재배치됩니다. 검색 상자 옆 버튼을 누르면 NVazenMenu 스타일의 Phone/System/Both 사이드 패널이 열려 KDE Connect 조작과 실시간 시스템 정보를 제공합니다.',
                         '0.5.0은 Plasma 환경 없이 SDDM에서 NVDE를 시작할 때 아이콘과 색상이 Breeze로 돌아가던 문제도 수정했습니다. 세션이 KDE kdedefaults 설정 카스케이드를 내보내고 D-Bus로 활성화된 앱에도 전달합니다. 0.4의 작업 패널, 작업 보기, 스냅 레이아웃, Wi-Fi 선택, 썸네일, NVDE 잠금 화면을 이어받습니다.',
                         'NVDE는 GPLv3이며 ./install.sh --deps로 기존 Arch 계열 시스템에 설치합니다. ISO가 아닙니다. 요구 사항, 스크린샷, 알려진 제한은 NVDE 페이지와 README를 확인해 주세요.'
+                    ]
+                }
+            },
+            '2026-12-22': {
+                tag: { en: 'Roundup', zh: '综述', ja: 'まとめ', ko: '요약' },
+                title: {
+                    en: 'A busy December: nvkzen 1, ProcManager 1.1 and DeepTerminal 6',
+                    zh: '忙碌的十二月：nvkzen 1、ProcManager 1.1 与 DeepTerminal 6',
+                    ja: '忙しい 12 月：nvkzen 1、ProcManager 1.1、DeepTerminal 6',
+                    ko: '바쁜 12월: nvkzen 1, ProcManager 1.1, DeepTerminal 6'
+                },
+                summary: {
+                    en: 'A month of releases across the Azen repos: the nvkzen installer, ProcManager 1.1, DeepTerminal 6.0, nvazen-id 1.1, Azen Clock time zones and the NVazenMenu side panel.',
+                    zh: 'Azen 各仓库在十二月集中更新：nvkzen 安装器、ProcManager 1.1、DeepTerminal 6.0、nvazen-id 1.1、Azen Clock 时区与 NVazenMenu 侧面板。',
+                    ja: '12 月は Azen の各リポジトリで更新が続きました。nvkzen インストーラー、ProcManager 1.1、DeepTerminal 6.0、nvazen-id 1.1、Azen Clock のタイムゾーン、NVazenMenu のサイドパネルです。',
+                    ko: '12월에는 Azen 저장소 곳곳에서 업데이트가 이어졌습니다. nvkzen 설치 프로그램, ProcManager 1.1, DeepTerminal 6.0, nvazen-id 1.1, Azen Clock 시간대, NVazenMenu 사이드 패널입니다.'
+                },
+                body: {
+                    en: [
+                        'December brought a steady stream of updates to the Azen repositories. Here is what landed before the NVDE 0.5.0 release on the 24th.',
+                        'The nvkzen installer now asks for Wi-Fi with numbered choices before checking the installation information. It also verifies that the target os-release identifies the installed system as nvkzen and confirms that Baloo/KRunner indexing is disabled and Akonadi is absent. nvkzen 1 is the 1.3 GB terminal live installer with a full KDE desktop after installation.',
+                        'ProcManager 1.1.0 adds an Apps view with per-application grouping. DeepTerminal 6.0.0 is a native Qt6/C++ rewrite of the window, terminal widget and settings, followed by a fix for Ctrl+V paste in terminal views.',
+                        'Other updates: nvazen-id 1.1.0 brings a sketch-style layout with the icon, edition and system details plus theme-aware colours; Azen Clock can now detect the time zone from the network; NVazenMenu added a merged Phone/System view to its side panel and blended category tiles into the panel.'
+                    ],
+                    zh: [
+                        '十二月里 Azen 各仓库持续更新。以下是 24 日 NVDE 0.5.0 发布之前已经上线的内容。',
+                        'nvkzen 安装器现在会在检查安装信息前，用编号选项选择 Wi-Fi；它还会验证目标 os-release 将已安装系统标识为 nvkzen，并确认 Baloo/KRunner 索引已关闭、Akonadi 已移除。nvkzen 1 是 1.3 GB 的终端 live 安装器，安装后得到完整 KDE 桌面。',
+                        'ProcManager 1.1.0 新增 Apps 视图，按应用分组；DeepTerminal 6.0.0 用原生 Qt6/C++ 重写了窗口、终端控件和设置，随后修复了终端视图中的 Ctrl+V 粘贴。',
+                        '其他更新：nvazen-id 1.1.0 带来草图风格布局，显示图标、版本和系统详情，并支持随主题变色的配色；Azen Clock 现在可以从网络检测时区；NVazenMenu 的侧面板新增 Phone/System 合并视图，分类磁贴与面板更自然地融合。'
+                    ],
+                    ja: [
+                        '12 月は Azen の各リポジトリで更新が続きました。24 日の NVDE 0.5.0 リリースまでに入ったものをまとめます。',
+                        'nvkzen インストーラーは、インストール情報を確認する前に番号付きの Wi-Fi 選択を表示するようになりました。インストール先の os-release が nvkzen を名乗ることを検証し、Baloo/KRunner のインデックスが無効で Akonadi がないことも確認します。nvkzen 1 は 1.3 GB の端末ライブインストーラーで、インストール後は完全な KDE デスクトップになります。',
+                        'ProcManager 1.1.0 はアプリごとにまとめる Apps ビューを追加しました。DeepTerminal 6.0.0 はウィンドウ、ターミナルウィジェット、設定を Qt6/C++ ネイティブに書き直し、続いてターミナル表示の Ctrl+V 貼り付けを修正しました。',
+                        'そのほか、nvazen-id 1.1.0 はアイコン・エディション・システム情報を並べたスケッチ風レイアウトとテーマ連動色を追加。Azen Clock はネットワークからタイムゾーンを検出できるようになり、NVazenMenu のサイドパネルには Phone/System の統合ビューとパネルになじむカテゴリタイルが加わりました。'
+                    ],
+                    ko: [
+                        '12월에는 Azen 저장소에 업데이트가 꾸준히 이어졌습니다. 24일 NVDE 0.5.0 릴리스 전까지 반영된 내용을 정리합니다.',
+                        'nvkzen 설치 프로그램은 설치 정보를 확인하기 전에 번호가 붙은 Wi-Fi 선택지를 보여 줍니다. 대상 os-release가 설치된 시스템을 nvkzen으로 식별하는지 검증하고, Baloo/KRunner 인덱싱이 꺼져 있고 Akonadi가 없는지도 확인합니다. nvkzen 1은 1.3GB 터미널 라이브 설치 프로그램이며 설치 후에는 완전한 KDE 데스크톱을 제공합니다.',
+                        'ProcManager 1.1.0은 앱별로 묶어 보여 주는 Apps 화면을 추가했습니다. DeepTerminal 6.0.0은 창, 터미널 위젯, 설정을 Qt6/C++ 네이티브로 다시 작성했고, 이어서 터미널 화면의 Ctrl+V 붙여넣기를 수정했습니다.',
+                        '그 밖에 nvazen-id 1.1.0은 아이콘, 에디션, 시스템 정보를 함께 보여 주는 스케치 스타일 레이아웃과 테마 연동 색상을 추가했습니다. Azen Clock은 네트워크에서 시간대를 감지할 수 있게 되었고, NVazenMenu 사이드 패널에는 Phone/System 통합 보기와 패널에 어울리는 카테고리 타일이 들어갔습니다.'
                     ]
                 }
             },

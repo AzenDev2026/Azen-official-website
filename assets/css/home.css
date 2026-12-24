@@ -919,3 +919,48 @@
     margin-left: 4px;
     white-space: nowrap;
 }
+
+/* ---------- NVDE promo band ---------- */
+.nvde-promo-section { padding-top: 10px; padding-bottom: 58px; }
+.nvde-promo-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    gap: 30px;
+    align-items: center;
+    padding: 30px;
+    background:
+        radial-gradient(620px 280px at 6% 0%, rgba(0, 120, 212, 0.16), transparent 62%),
+        radial-gradient(520px 260px at 100% 100%, rgba(124, 92, 255, 0.12), transparent 60%),
+        var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+.nvde-promo-copy h2 {
+    font-size: clamp(24px, 3.1vw, 36px);
+    line-height: 1.15;
+    letter-spacing: -0.3px;
+    margin-bottom: 12px;
+}
+.nvde-promo-copy p { color: var(--text-2); font-size: 15px; line-height: 1.72; }
+.nvde-promo-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    margin-bottom: 10px;
+}
+.nvde-promo-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; }
+.nvde-promo-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.nvde-promo-media a { display: block; }
+.nvde-promo-media img {
+    display: block;
+    width: 100%;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-float);
+}
+@media (max-width: 900px) {
+    .nvde-promo-card { grid-template-columns: 1fr; padding: 20px; }
+    .nvde-promo-section { padding-bottom: 40px; }
+}

@@ -8,7 +8,7 @@
 
     NV.translations = {
         en: {
-            update_counter: 'update 33',
+            update_counter: 'update 34',
             nav_home: 'Home',
             scroll_hint: 'Scroll down',
             nav_news: 'News',
@@ -42,6 +42,11 @@
             download_text: 'Download ISO',
             hero_alert: 'NVazen Linux rolling release always brings you the latest NAAP engine and system improvements',
             image_caption: 'This screenshot shows NVazen Linux in action',
+            home_nvde_kicker: 'NVDE 0.5.0',
+            home_nvde_title: 'A new desktop layer for the Azen ecosystem.',
+            home_nvde_desc: 'NVDE is a Wayland-only desktop environment built on KWin and Quickshell. Version 0.5.0 adds desktop icons with right-click file actions, a resizable Task Menu, a Phone/System side panel and a theme fix for real logins.',
+            home_nvde_btn: 'Explore NVDE',
+            home_nvde_source: 'Source',
             hero_claim_1: 'Looks like Windows 11,',
             hero_claim_2: 'but better than Windows 11.',
             hero_claim_sub: 'The familiar Windows 11 layout — without the bloat, the telemetry or the forced reboots. Everything you like, nothing you don\'t, on the hardware Microsoft left behind.',
@@ -157,7 +162,7 @@
             comments: '"NVazen gives me a clean, pure Linux experience. The ALRM 4 in NVazen Linux is amazing."\n— Community feedback\n\n"The ISO is finally here — downloaded from Internet Archive and installed successfully!"\n— Tester\n\n"The customization based on Arch is clever. Runs smoothly on my old machine. Looking forward to the ecosystem!"'
         },
         zh: {
-            update_counter: '第 33 次更新',
+            update_counter: '第 34 次更新',
             nav_home: '首页',
             scroll_hint: '向下滚动',
             nav_news: '新闻',
@@ -191,6 +196,11 @@
             download_text: '下载 ISO',
             hero_alert: 'NVazen Linux 滚动更新，始终为你带来最新的 NAAP 引擎与系统改进',
             image_caption: '此照片为 NVazen Linux 的实机演示',
+            home_nvde_kicker: 'NVDE 0.5.0',
+            home_nvde_title: 'Azen 生态的新桌面层。',
+            home_nvde_desc: 'NVDE 是一个基于 KWin 与 Quickshell 的 Wayland 桌面环境。0.5.0 带来带右键文件操作的桌面图标、可调大小的 Task Menu、Phone/System 侧面板，以及真实登录下的图标配色修复。',
+            home_nvde_btn: '了解 NVDE',
+            home_nvde_source: '源码',
             hero_claim_1: '看起来像 Windows 11，',
             hero_claim_2: '但比 Windows 11 更好用。',
             hero_claim_sub: '熟悉的 Windows 11 布局，却没有臃肿、遥测和强制重启。你喜欢的全都在，不想要的都没有——连微软都放弃的旧电脑也能轻松跑起来。',
@@ -305,7 +315,7 @@
             comments: '"NVazen 给了我一种干净、纯粹的 Linux 体验。NVazen Linux 搭载的 ALRM 4 更是让人惊喜。"\n— 来自社区的反馈\n\n"ISO 镜像终于来了，已经在 Internet Archive 下载并安装成功！"\n— 测试用户\n\n"基于 Arch 的定制很巧妙，在我的旧电脑上也能流畅运行。期待后续的软件生态完善！"'
         },
         ja: {
-            update_counter: '更新 33',
+            update_counter: '更新 34',
             nav_home: 'ホーム',
             scroll_hint: 'スクロール',
             nav_news: 'ニュース',
@@ -339,6 +349,11 @@
             download_text: 'ISO をダウンロード',
             hero_alert: 'NVazen Linux ローリングリリースは常に最新の NAAP エンジンとシステム改善を提供します',
             image_caption: 'このスクリーンショットは NVazen Linux の実機デモです',
+            home_nvde_kicker: 'NVDE 0.5.0',
+            home_nvde_title: 'Azen エコシステムの新しいデスクトップレイヤー。',
+            home_nvde_desc: 'NVDE は KWin と Quickshell で作られた Wayland 専用デスクトップ環境です。0.5.0 では右クリック操作付きのデスクトップアイコン、サイズ変更可能なタスクメニュー、Phone/System サイドパネル、実ログインでのテーマ修正を追加しました。',
+            home_nvde_btn: 'NVDE を見る',
+            home_nvde_source: 'ソース',
             hero_claim_1: 'Windows 11 にそっくり、',
             hero_claim_2: 'でも Windows 11 よりずっと良い。',
             hero_claim_sub: '使い慣れた Windows 11 のレイアウトそのままに、肥大化も、テレメトリも、強制再起動もありません。欲しいものはすべて、いらないものは一切なし。Microsoft が見捨てた古い PC でも快適に動きます。',
@@ -454,7 +469,7 @@
             comments: '"NVazen はクリーンで純粋な Linux 体験を提供します。NVazen Linux の ALRM 4 は素晴らしいです。"\n— コミュニティフィードバック\n\n"ISO がついに登場 — Internet Archive からダウンロードして無事インストールしました！"\n— テスター\n\n"Arch ベースのカスタマイズは巧妙で、古いマシンでもスムーズに動作します。"'
         },
         ko: {
-            update_counter: '업데이트 33',
+            update_counter: '업데이트 34',
             nav_home: '홈',
             scroll_hint: '스크롤',
             nav_news: '뉴스',
@@ -488,6 +503,11 @@
             download_text: 'ISO 다운로드',
             hero_alert: 'NVazen Linux 롤링 릴리스는 항상 최신 NAAP 엔진과 시스템 개선을 제공합니다',
             image_caption: '이 스크린샷은 NVazen Linux의 실제 데모입니다',
+            home_nvde_kicker: 'NVDE 0.5.0',
+            home_nvde_title: 'Azen 생태계를 위한 새로운 데스크톱 레이어.',
+            home_nvde_desc: 'NVDE는 KWin과 Quickshell로 만든 Wayland 전용 데스크톱 환경입니다. 0.5.0은 우클릭 파일 작업이 가능한 데스크톱 아이콘, 크기 조절 작업 메뉴, Phone/System 사이드 패널, 실제 로그인에서의 테마 수정을 추가했습니다.',
+            home_nvde_btn: 'NVDE 살펴보기',
+            home_nvde_source: '소스',
             hero_claim_1: 'Windows 11처럼 보이지만,',
             hero_claim_2: 'Windows 11보다 훨씬 좋습니다.',
             hero_claim_sub: '익숙한 Windows 11 레이아웃 그대로, 불필요한 요소도 텔레메트리도 강제 재부팅도 없습니다. 필요한 것은 모두, 원하지 않는 것은 전혀 없이 — Microsoft가 버린 오래된 PC에서도 쾌적하게.',
