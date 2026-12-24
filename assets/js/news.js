@@ -5,8 +5,53 @@
     'use strict';
 
     window.NV_NEWS = {
-        order: ['2026-11-27', '2026-11-26', '2026-11-21', '2026-10-06', '2026-10-01'],
+        order: ['2026-12-24', '2026-11-27', '2026-11-26', '2026-11-21', '2026-10-06', '2026-10-01'],
         articles: {
+            '2026-12-24': {
+                tag: { en: 'Release', zh: '发布', ja: 'リリース', ko: '릴리스' },
+                title: {
+                    en: 'NVDE 0.5.0 — a desktop layer and a Phone/System side panel',
+                    zh: 'NVDE 0.5.0 —— 桌面层与 Phone/System 侧面板',
+                    ja: 'NVDE 0.5.0 — デスクトップレイヤーと Phone/System サイドパネル',
+                    ko: 'NVDE 0.5.0 — 데스크톱 레이어와 Phone/System 사이드 패널'
+                },
+                summary: {
+                    en: 'The Wayland desktop environment gets desktop icons, right-click file actions, a resizable Start menu and a KDE Connect/system side panel. The source is now public on GitHub.',
+                    zh: '这个 Wayland 桌面环境新增桌面图标、右键文件操作、可调大小的开始菜单与 KDE Connect/系统侧面板；源码现已公开到 GitHub。',
+                    ja: 'Wayland デスクトップ環境にデスクトップアイコン、右クリックのファイル操作、サイズ変更可能なスタートメニュー、KDE Connect/システムのサイドパネルが加わりました。ソースは GitHub で公開されています。',
+                    ko: 'Wayland 데스크톱 환경에 데스크톱 아이콘, 우클릭 파일 작업, 크기 조절이 가능한 시작 메뉴, KDE Connect/시스템 사이드 패널이 추가되었습니다. 소스는 GitHub에 공개되었습니다.'
+                },
+                body: {
+                    en: [
+                        'NVDE 0.5.0 is available today on GitHub. NVDE is a Wayland-only desktop environment that runs KWin directly and draws its own shell with Quickshell instead of running plasmashell, while keeping KDE applications, icons and configuration.',
+                        'The headline addition is a real desktop layer. NVDE now draws the wallpaper and the icons from ~/Desktop, supports single and Ctrl selection, rubber-band selection and double-click launch, and provides right-click menus for the desktop and its files. New folder, new text file, copy, cut, paste, rename, move to trash, properties, open terminal and a wallpaper picker are built in.',
+                        'The Task Menu can be resized from NVDE Settings or with Ctrl+= / Ctrl+- / Ctrl+0, and its pinned, app-folder and All-apps grids reflow with the new size. A button beside the search box opens an NVazenMenu-style Phone/System/Both side panel with KDE Connect controls and live system information.',
+                        '0.5.0 also fixes icon and colour themes falling back to Breeze when NVDE is started from SDDM without Plasma\'s environment: the session now exports the KDE kdedefaults cascade and passes it to D-Bus activated applications. It builds on the Task Panel, Task View, snap layouts, Wi-Fi picker, thumbnails and NVDE lock screen already present in the 0.4 line.',
+                        'NVDE is GPLv3 and installs into an existing Arch-based system with ./install.sh --deps; it is not an ISO. See the NVDE page and the README for requirements, screenshots and known limitations.'
+                    ],
+                    zh: [
+                        'NVDE 0.5.0 今天在 GitHub 发布。NVDE 是一个只用 Wayland 的桌面环境：它直接运行 KWin，并用 Quickshell 绘制自己的外壳，而不是启动 plasmashell；同时保留 KDE 应用、图标与配置。',
+                        '这次最重要的新增是一层真正的桌面：NVDE 现在会绘制壁纸与 ~/Desktop 里的图标，支持单选、Ctrl 多选、拖框选择和双击打开，并为桌面和文件提供右键菜单。新建文件夹、新建文本文件、复制、剪切、粘贴、重命名、移到回收站、属性、打开终端和壁纸选择器都已内置。',
+                        'Task Menu 可以在 NVDE 设置中或用 Ctrl+= / Ctrl+- / Ctrl+0 调整大小，固定应用、应用文件夹与 All apps 网格会随宽度重新排列。搜索框旁的按钮会打开 NVazenMenu 风格的 Phone/System/Both 侧面板，提供 KDE Connect 操作与实时系统信息。',
+                        '0.5.0 还修复了从 SDDM 启动 NVDE 时图标与配色回退到 Breeze 的问题：会话现在会导出 KDE kdedefaults 配置级联，并同步给 D-Bus 激活的应用。它延续了 0.4 的 Task Panel、Task View、贴靠布局、Wi-Fi 选网、缩略图与 NVDE 锁屏。',
+                        'NVDE 使用 GPLv3，通过 ./install.sh --deps 安装到现有 Arch 系系统，不是一张 ISO。依赖、截图与已知限制见 NVDE 页面和 README。'
+                    ],
+                    ja: [
+                        'NVDE 0.5.0 を GitHub で公開しました。NVDE は KWin を直接起動し、plasmashell の代わりに Quickshell で独自シェルを描画する Wayland 専用デスクトップ環境です。KDE アプリ、アイコン、設定をそのまま利用します。',
+                        '今回の目玉は本格的なデスクトップレイヤーです。壁紙と ~/Desktop のアイコンを描画し、単一選択・Ctrl 選択・範囲選択・ダブルクリック起動に対応。デスクトップとファイルの右クリックメニューから、新しいフォルダー、テキストファイル作成、コピー、切り取り、貼り付け、名前変更、ゴミ箱、プロパティ、ターミナル起動、壁紙ピッカーを利用できます。',
+                        'タスクメニューは NVDE 設定または Ctrl+= / Ctrl+- / Ctrl+0 でサイズを変更でき、ピン留め・アプリフォルダー・アプリ一覧のグリッドが幅に合わせて並び替わります。検索ボックスの隣のボタンから、NVazenMenu 風の Phone/System/Both サイドパネルを開き、KDE Connect 操作とリアルタイムのシステム情報を確認できます。',
+                        '0.5.0 では、Plasma の環境なしで SDDM から起動した際にアイコンと配色が Breeze に戻る問題も修正しました。セッションが KDE の kdedefaults 設定カスケードをエクスポートし、D-Bus で起動されるアプリにも渡します。0.4 のタスクパネル、タスクビュー、スナップレイアウト、Wi-Fi 選択、サムネイル、NVDE ロック画面を引き継いでいます。',
+                        'NVDE は GPLv3 で、既存の Arch 系システムに ./install.sh --deps でインストールします（ISO ではありません）。要件、スクリーンショット、既知の制限は NVDE ページと README を参照してください。'
+                    ],
+                    ko: [
+                        'NVDE 0.5.0이 GitHub에 공개되었습니다. NVDE는 KWin을 직접 실행하고 plasmashell 대신 Quickshell로 자체 셸을 그리는 Wayland 전용 데스크톱 환경이며, KDE 앱과 아이콘, 설정을 그대로 유지합니다.',
+                        '이번 핵심은 진짜 데스크톱 레이어입니다. 배경화면과 ~/Desktop의 아이콘을 그리며 단일/Ctrl 선택, 범위 선택, 더블클릭 실행을 지원합니다. 데스크톱과 파일의 우클릭 메뉴에서 새 폴더, 텍스트 파일, 복사, 잘라내기, 붙여넣기, 이름 바꾸기, 휴지통, 속성, 터미널 실행, 배경화면 선택기를 사용할 수 있습니다.',
+                        '작업 메뉴는 NVDE 설정 또는 Ctrl+= / Ctrl+- / Ctrl+0으로 크기를 바꿀 수 있으며 고정 앱, 앱 폴더, 전체 앱 그리드가 새 크기에 맞춰 재배치됩니다. 검색 상자 옆 버튼을 누르면 NVazenMenu 스타일의 Phone/System/Both 사이드 패널이 열려 KDE Connect 조작과 실시간 시스템 정보를 제공합니다.',
+                        '0.5.0은 Plasma 환경 없이 SDDM에서 NVDE를 시작할 때 아이콘과 색상이 Breeze로 돌아가던 문제도 수정했습니다. 세션이 KDE kdedefaults 설정 카스케이드를 내보내고 D-Bus로 활성화된 앱에도 전달합니다. 0.4의 작업 패널, 작업 보기, 스냅 레이아웃, Wi-Fi 선택, 썸네일, NVDE 잠금 화면을 이어받습니다.',
+                        'NVDE는 GPLv3이며 ./install.sh --deps로 기존 Arch 계열 시스템에 설치합니다. ISO가 아닙니다. 요구 사항, 스크린샷, 알려진 제한은 NVDE 페이지와 README를 확인해 주세요.'
+                    ]
+                }
+            },
             '2026-11-27': {
                 tag: { en: 'Release', zh: '发布', ja: 'リリース', ko: '릴리스' },
                 title: {

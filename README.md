@@ -11,7 +11,8 @@ Live site: **https://azen.dev**
 | `index.html` | Home: split hero banner, latest release + screenshots, NAAP technology, news, download, reviews, hardware requirements |
 | `news.html` | Azen News: dated editions browsable like a file manager |
 | `downloads.html` | Download center: ISO version list |
-| `ecosystem.html` | NVazen ecosystem: every mature component (NAAP, NVazenMenu, DeepTerminal, Azenium…) grouped by category, with links |
+| `ecosystem.html` | NVazen ecosystem: every mature component (NAAP, NVDE, NVazenMenu, DeepTerminal, Azenium…) grouped by category, with links |
+| `nvde.html` | NVDE 0.5.0 — the Wayland desktop environment built on KWin and Quickshell: features, screenshots and install steps |
 | `support.html` | GitHub repository list (the whole Azen ecosystem) |
 | `distro.html` | Distribution list (cards render same-directory Markdown files as details) |
 | `search.html` | Search portal (search engine, quick links, clock, open-meteo weather) |
@@ -30,9 +31,12 @@ Every page uses a **collapsible left sidebar** for navigation. Click the double-
 | `assets/css/distro.css` | Distro list page styles (including Markdown rendering styles) |
 | `assets/css/search.css` | Search portal styles |
 | `assets/css/ecosystem.css` | Ecosystem page styles (hero, grouped component cards, accent icons, CTA) |
+| `assets/css/nvde.css` | NVDE page styles (hero figure, feature grid, gallery, install steps) |
 | `assets/js/i18n.js` | Four-language dictionaries (en / zh / ja / ko); missing keys fall back to English |
 | `assets/js/site.js` | Shared runtime: preferences (`nvazen_user_prefs`), theme, language, background effects, sidebar toggle, settings menu, scroll reveal |
 | `assets/js/ecosystem-i18n.js` | Ecosystem page translations, merged into `NV.translations` after `i18n.js` |
+| `assets/js/nvde-i18n.js` | NVDE page translations (en / zh / ja / ko), merged the same way |
+| `assets/nvde/` | Optimized NVDE screenshots used by `nvde.html` |
 | `assets/js/home.js` | Home page behaviour: title animation, screenshot carousel, news carousel, smooth scrolling |
 | `assets/js/distro.js` | Distro page behaviour: detail view, dependency-free Markdown parser |
 | `assets/js/search.js` | Search portal behaviour: engines, quick links, clock, weather |

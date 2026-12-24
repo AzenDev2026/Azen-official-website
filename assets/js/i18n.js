@@ -8,7 +8,7 @@
 
     NV.translations = {
         en: {
-            update_counter: 'update 32',
+            update_counter: 'update 33',
             nav_home: 'Home',
             scroll_hint: 'Scroll down',
             nav_news: 'News',
@@ -133,6 +133,7 @@
             gh_page_desc: 'Browse all GitHub repositories related to the NVazen project, or visit the developer profile directly.',
             gh_main_desc: 'NVazen project main repository, containing system configuration, scripts, docs and core development.',
             gh_resource_desc: 'Stores system resource files such as wallpapers, icons, themes and other static assets.',
+            gh_nvde_desc: 'NVDE — a Windows 11-style Wayland desktop environment built on KWin and Quickshell.',
             gh_naap_desc: 'NAAP technology — Linux App Nap: freeze minimized apps, unfreeze on focus.',
             gh_deepterminal_desc: 'DeepTerminal — a native Qt terminal with real PTY, tabs and styled prompts.',
             gh_nvazensettings_desc: 'NVazen Settings — a Windows 11 style settings center (QML + C++ launcher).',
@@ -156,7 +157,7 @@
             comments: '"NVazen gives me a clean, pure Linux experience. The ALRM 4 in NVazen Linux is amazing."\n— Community feedback\n\n"The ISO is finally here — downloaded from Internet Archive and installed successfully!"\n— Tester\n\n"The customization based on Arch is clever. Runs smoothly on my old machine. Looking forward to the ecosystem!"'
         },
         zh: {
-            update_counter: '第 32 次更新',
+            update_counter: '第 33 次更新',
             nav_home: '首页',
             scroll_hint: '向下滚动',
             nav_news: '新闻',
@@ -280,6 +281,7 @@
             gh_page_desc: '浏览 NVazen 项目相关的所有 GitHub 仓库，或直接访问开发者主页。',
             gh_main_desc: 'NVazen 项目主仓库，包含系统配置、脚本、文档与核心开发内容。',
             gh_resource_desc: '存放系统资源文件，如壁纸、图标、主题等静态资源。',
+            gh_nvde_desc: 'NVDE — Windows 11 风格 Wayland 桌面环境，基于 KWin 与 Quickshell。',
             gh_naap_desc: 'NAAP 技术 — Linux 版 App Nap：最小化冻结应用，聚焦解冻。',
             gh_deepterminal_desc: 'DeepTerminal — 基于 Qt 的原生终端，真 PTY、标签页、彩色提示符。',
             gh_nvazensettings_desc: 'NVazen Settings — Windows 11 风格设置中心（QML + C++ 启动器）。',
@@ -303,7 +305,7 @@
             comments: '"NVazen 给了我一种干净、纯粹的 Linux 体验。NVazen Linux 搭载的 ALRM 4 更是让人惊喜。"\n— 来自社区的反馈\n\n"ISO 镜像终于来了，已经在 Internet Archive 下载并安装成功！"\n— 测试用户\n\n"基于 Arch 的定制很巧妙，在我的旧电脑上也能流畅运行。期待后续的软件生态完善！"'
         },
         ja: {
-            update_counter: '更新 32',
+            update_counter: '更新 33',
             nav_home: 'ホーム',
             scroll_hint: 'スクロール',
             nav_news: 'ニュース',
@@ -428,6 +430,7 @@
             gh_main_desc: 'NVazen プロジェクトのメインリポジトリ。システム設定、スクリプト、ドキュメント、コア開発を含みます。',
             gh_resource_desc: '壁紙、アイコン、テーマなどの静的リソースファイルを保存しています。',
 
+            gh_nvde_desc: 'NVDE — KWin と Quickshell で作られた Windows 11 風 Wayland デスクトップ環境。',
             gh_naap_desc: 'NAAP 技術 — Linux 版 App Nap：最小化時にアプリを凍結、フォーカスで解凍。',
             gh_deepterminal_desc: 'DeepTerminal — Qt ベースのネイティブ端末。真の PTY、タブ、スタイル付きプロンプト。',
             gh_nvazensettings_desc: 'NVazen Settings — Windows 11 スタイルの設定センター（QML + C++ ランチャー）。',
@@ -451,7 +454,7 @@
             comments: '"NVazen はクリーンで純粋な Linux 体験を提供します。NVazen Linux の ALRM 4 は素晴らしいです。"\n— コミュニティフィードバック\n\n"ISO がついに登場 — Internet Archive からダウンロードして無事インストールしました！"\n— テスター\n\n"Arch ベースのカスタマイズは巧妙で、古いマシンでもスムーズに動作します。"'
         },
         ko: {
-            update_counter: '업데이트 32',
+            update_counter: '업데이트 33',
             nav_home: '홈',
             scroll_hint: '스크롤',
             nav_news: '뉴스',
@@ -576,6 +579,7 @@
             gh_main_desc: 'NVazen 프로젝트 메인 저장소. 시스템 설정, 스크립트, 문서 및 핵심 개발 내용을 포함합니다.',
             gh_resource_desc: '배경화면, 아이콘, 테마 등 정적 리소스 파일을 저장합니다.',
 
+            gh_nvde_desc: 'NVDE — KWin과 Quickshell로 만든 Windows 11 스타일 Wayland 데스크톱 환경.',
             gh_naap_desc: 'NAAP 기술 — Linux용 App Nap: 최소화 시 앱을 동결하고 포커스 시 해동합니다.',
             gh_deepterminal_desc: 'DeepTerminal — Qt 기반 네이티브 터미널. 진짜 PTY, 탭, 스타일드 프롬프트.',
             gh_nvazensettings_desc: 'NVazen Settings — Windows 11 스타일 설정 센터(QML + C++ 런처).',

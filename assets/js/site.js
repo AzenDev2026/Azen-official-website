@@ -45,6 +45,11 @@
             var text = t(lang, key);
             if (text !== '') el[i].textContent = text;
         }
+        var altEl = document.querySelectorAll('[data-i18n-alt]');
+        for (var j = 0; j < altEl.length; j++) {
+            var altText = t(lang, altEl[j].getAttribute('data-i18n-alt'));
+            if (altText !== '') altEl[j].setAttribute('alt', altText);
+        }
         document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : lang);
         /* 手机顶栏只显示图标：给每个导航项补 title / aria-label，便于识别与读屏 */
         document.querySelectorAll('.side-link .side-label').forEach(function (label) {
